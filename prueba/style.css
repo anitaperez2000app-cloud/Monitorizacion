@@ -1,0 +1,16 @@
+.Titulo{
+    background-color: #e365f6;
+    padding: 1rem;
+    text-align: center;
+}
+
+.menu{
+    background-color: #af98b3;
+    padding: 1rem;
+    text-align: right;
+}
+
+.Body{
+    background-color: #473943;
+    padding: 1rem;
+}
